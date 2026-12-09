@@ -18,7 +18,9 @@ body {
     color: var(--accent1-color);
 }
 
-header, main, footer {
+header,
+main,
+footer {
     width: 840px;
     margin: 0 auto;
 }
@@ -57,7 +59,8 @@ header nav a:hover {
     color: #ffffff;
 }
 
-h1, h2 {
+h1,
+h2 {
     font-family: var(--heading-font);
     color: var(--primary-color);
 }
@@ -74,7 +77,7 @@ h1, h2 {
     height: auto;
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -159,6 +162,129 @@ h1 {
 .adventure-gallery figcaption {
     margin-top: 0.4rem;
     font-size: 0.85rem;
+    color: var(--accent1-color);
+}
+
+/* Contact Us Page */
+.company-info {
+    text-align: center;
+    margin: 1.5rem 0;
+    line-height: 1.6;
+}
+
+.company-info h1 {
+    margin-bottom: 0.5rem;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 2rem 0;
+    align-items: start;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 415px;
+    border: 1px solid #ccc;
+    display: block;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    padding: 1.2rem;
+    background-color: #f4f4f4;
+    border: 1px solid #ccc;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.form-group label,
+.form-group legend {
+    font-weight: 700;
+    color: var(--accent1-color);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    padding: 0.5rem;
+    border: 1px solid #767676;
+    font-family: var(--body-font);
+    font-size: 0.95rem;
+    background-color: #ffffff;
+    color: var(--accent1-color);
+}
+
+fieldset.form-group {
+    border: 1px solid #ccc;
+    padding: 0.75rem;
+}
+
+fieldset.form-group label,
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.submit-btn {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: var(--accent1-color);
+}
+
+.employees {
+    margin: 2rem 0;
+    padding: 1.5rem 1rem;
+    background-color: #f4f4f4;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.employees h2 {
+    margin-bottom: 1.2rem;
+}
+
+.employee-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.employee-gallery figure {
+    margin: 0;
+}
+
+.employee-gallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.employee-gallery figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 700;
     color: var(--accent1-color);
 }
 
